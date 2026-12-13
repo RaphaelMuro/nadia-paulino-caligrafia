@@ -11,7 +11,7 @@
 
   for (const link of document.querySelectorAll("a.whatsapp")) {
     link.href = linkWhatsapp(
-      "Olá, Nadia! Gostaria de um orçamento de caligrafia para convites.",
+      "Olá, Nádia! Gostaria de um orçamento de caligrafia para convites.",
     );
     link.target = "_blank";
     link.rel = "noopener noreferrer";
@@ -21,7 +21,7 @@
     const nome = campoNome.value.trim();
     const trecho = nome ? ` com o nome "${nome}"` : "";
     enviarEstilo.href = linkWhatsapp(
-      `Olá, Nadia! Gostaria de um orçamento de convite${trecho} no estilo ${estiloEscolhido}.`,
+      `Olá, Nádia! Gostaria de um orçamento de convite${trecho} no estilo ${estiloEscolhido}.`,
     );
   };
 

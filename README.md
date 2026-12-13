@@ -1,6 +1,6 @@
-# Nadia Paulino · Caligrafia Artística
+# Nádia Paulino · Caligrafia Artística
 
-Landing page estática para a calígrafa Nadia Paulino, em Divinópolis (MG).
+Landing page estática para a calígrafa Nádia Paulino, em Divinópolis (MG).
 
 ## Arquivos
 
@@ -8,6 +8,7 @@ Landing page estática para a calígrafa Nadia Paulino, em Divinópolis (MG).
 - `styles.css`: estilos, com cores, fontes e espaçamentos em variáveis.
 - `main.js`: links do WhatsApp com mensagem pronta e provador de nome em caligrafia.
 - `retrato.webp`: foto da calígrafa, sem metadados.
+- `logo-tinta.webp` e `logo-claro.webp`: logo recortada com fundo transparente, nas duas cores.
 - `icone.svg`: favicon.
 
 ## Provador de nome
@@ -26,6 +27,6 @@ Site estático, sem dependências nem build. Basta servir a pasta (ex.: GitHub P
 
 ## Pendências
 
-- Fotos reais de convites e trabalhos da Nadia.
+- Fotos reais de convites e trabalhos da Nádia.
 - Avaliações do Google, se houver.
 - Domínio próprio, `sitemap.xml` e `robots.txt` após definir o endereço final.
