@@ -455,11 +455,28 @@ input:focus-visible {
 .instagram {
   display: inline-flex;
   align-items: center;
-  min-height: 46px;
-  margin-top: 16px;
+  gap: 10px;
+  min-height: 48px;
+  margin-top: 24px;
+  padding: 0 24px;
+  border: 1px solid var(--oliva);
+  border-radius: 999px;
   color: var(--oliva-escuro);
   font-weight: 600;
-  text-underline-offset: 5px;
+  text-decoration: none;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+
+.instagram:hover {
+  background: var(--oliva-escuro);
+  color: var(--papel);
+}
+
+.instagram svg {
+  width: 22px;
+  height: 22px;
 }
 
 .historia {
