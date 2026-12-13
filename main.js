@@ -11,7 +11,7 @@
 
   for (const link of document.querySelectorAll("a.whatsapp")) {
     link.href = linkWhatsapp(
-      "Olá, Nádia! Gostaria de um orçamento de caligrafia para convites.",
+      "Olá, Nádia! Vim pelo site e quero saber mais sobre seus convites.",
     );
     link.target = "_blank";
     link.rel = "noopener noreferrer";

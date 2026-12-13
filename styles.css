@@ -197,6 +197,18 @@ input:focus-visible {
   }
 }
 
+.acoes {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 14px;
+}
+
+.acoes .instagram {
+  min-height: 58px;
+  margin-top: 0;
+}
+
 .ocasioes-linha {
   font-family: var(--titulo);
   font-size: 24px;
