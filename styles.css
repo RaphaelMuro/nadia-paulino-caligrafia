@@ -452,6 +452,16 @@ input:focus-visible {
   color: var(--sepia);
 }
 
+.instagram {
+  display: inline-flex;
+  align-items: center;
+  min-height: 46px;
+  margin-top: 16px;
+  color: var(--oliva-escuro);
+  font-weight: 600;
+  text-underline-offset: 5px;
+}
+
 .historia {
   display: grid;
   grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
@@ -575,6 +585,14 @@ input:focus-visible {
   background: var(--tinta);
   color: #d8cfc0;
   font-size: 15px;
+}
+
+.aviso {
+  flex-basis: 100%;
+  padding-top: 12px;
+  border-top: 1px solid #3a342c;
+  color: #f0e6d4;
+  font-weight: 600;
 }
 
 .flutuante {
