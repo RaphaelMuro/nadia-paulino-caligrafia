@@ -21,6 +21,10 @@ O texto é inserido com `textContent`, sem `innerHTML`.
 
 O botão "Quero aprender a escrever bonito" leva ao curso Transforme sua Letra, na Hotmart.
 
+## Bordados
+
+Seção com o catálogo do WhatsApp Business e o Instagram @npontosebordados.
+
 ## Fontes
 
 Google Fonts, licença SIL Open Font License: Pinyon Script, Great Vibes, Parisienne, Cormorant e Mulish.
@@ -31,7 +35,6 @@ Site estático, sem dependências nem build. Basta servir a pasta (ex.: GitHub P
 
 ## Pendências
 
-- Confirmar se o WhatsApp também é o número comercial (37) 98836-1139.
 - Fotos reais de convites e trabalhos da Nádia.
 - Avaliações do Google, se houver.
 - Domínio próprio, `sitemap.xml` e `robots.txt` após definir o endereço final.

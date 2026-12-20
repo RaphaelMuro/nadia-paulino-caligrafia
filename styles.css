@@ -557,6 +557,36 @@ input:focus-visible {
   height: 22px;
 }
 
+.bordados {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: var(--bloco) var(--lateral) 0;
+  text-align: center;
+  color: var(--sepia);
+}
+
+.bordados h2 {
+  color: var(--tinta);
+}
+
+.bordados .titulo-script {
+  color: var(--ouro);
+}
+
+.bordados .acoes {
+  justify-content: center;
+  margin-top: 8px;
+}
+
+.bordados .instagram {
+  min-height: 46px;
+  margin-top: 0;
+}
+
 .historia {
   display: grid;
   grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
