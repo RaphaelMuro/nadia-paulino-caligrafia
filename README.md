@@ -17,6 +17,10 @@ A pessoa digita um nome e escolhe um de três estilos (Pinyon Script, Great Vibe
 O botão "Quero este estilo" abre o WhatsApp com o nome e o estilo escolhidos.
 O texto é inserido com `textContent`, sem `innerHTML`.
 
+## Curso
+
+O botão "Quero aprender a escrever bonito" leva ao curso Transforme sua Letra, na Hotmart.
+
 ## Fontes
 
 Google Fonts, licença SIL Open Font License: Pinyon Script, Great Vibes, Parisienne, Cormorant e Mulish.
@@ -27,7 +31,6 @@ Site estático, sem dependências nem build. Basta servir a pasta (ex.: GitHub P
 
 ## Pendências
 
-- Link do curso na Hotmart: o botão "Quero aprender a escrever bonito" (classe `curso`) abre o WhatsApp até o link chegar.
 - Confirmar se o WhatsApp também é o número comercial (37) 98836-1139.
 - Fotos reais de convites e trabalhos da Nádia.
 - Avaliações do Google, se houver.
