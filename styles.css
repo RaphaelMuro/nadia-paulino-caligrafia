@@ -291,7 +291,11 @@ input:focus-visible {
 }
 
 .caminhos .botao {
+  align-self: stretch;
   margin-top: auto;
+  padding: 12px 22px;
+  line-height: 1.25;
+  text-align: center;
 }
 
 .botao.curso {
