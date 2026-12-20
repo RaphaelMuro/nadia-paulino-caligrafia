@@ -1,5 +1,5 @@
 {
-  const numero = "5537998350662";
+  const numero = "5537988361139";
   const campoNome = document.getElementById("nome-convite");
   const nomeEscrito = document.getElementById("nome-escrito");
   const botoesEstilo = document.querySelectorAll(".estilos button");
